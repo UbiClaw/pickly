@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "bundle_identifier": "local.hoon.gallery",
+  "certificate_sha256": "ca5585844451d47ebfdb646e4c11b4fd6e2cb99bad91d7e48dec635f4d0bb203",
+  "certificate_sha1": "4113036E3409A77FBA7966019FCBF0B1EE0A0008",
+  "name": "Pickly Persistent Code Signing"
+}

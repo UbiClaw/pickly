@@ -1,0 +1,31 @@
+name: Build and test
+on:
+  push:
+    branches: [main]
+    paths-ignore: &release-doc-paths
+      - docs/**
+      - website/**
+      - README.md
+      - scripts/appcast.xml
+  pull_request:
+    paths-ignore: *release-doc-paths
+permissions:
+  contents: read
+jobs:
+  test:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [macos-26, macos-26-intel]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Build app
+        env:
+          PICKLY_SIGN_IDENTITY: '-'
+        run: ./scripts/build-app.sh
+      - name: Test
+        run: ./scripts/test.sh

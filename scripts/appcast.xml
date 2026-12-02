@@ -1,0 +1,21 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Pickly</title>
+        <item>
+            <title>1.0.0</title>
+            <pubDate>Thu, 03 Dec 2026 04:12:07 +0900</pubDate>
+            <link>https://ubiclaw.pages.dev/app/pickly/</link>
+            <sparkle:version>1100006</sparkle:version>
+            <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <description sparkle:format="markdown"><![CDATA[폴더와 사진 보관함의 사진·영상을 찾아보고 분류해요.
+]]></description>
+            <enclosure url="https://github.com/UbiClaw/pickly/releases/download/v1.0.0/Pickly-v1.0.0.dmg" length="5617344" type="application/octet-stream" sparkle:edSignature="mIPGUbHIyanrs1X9nYRdYsMKH8rz3uuyv2bpyTtAfaX8IQ0OyWMDnN4DG+WH7xplrddav01X/r9+WGc1BV8SBw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 3jl5eC/x+omkejqbA/ajfrZtI1/bjgL7Q/fxX+jN9X+sG3sTnXJ432Mp3Vv2EPe3jl2Ucc0Y8B9NQrlTzEW/DQ==
+length: 1257
+-->

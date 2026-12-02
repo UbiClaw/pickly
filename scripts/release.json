@@ -1,0 +1,19 @@
+{
+  "version": "1.0.0",
+  "build": 1100006,
+  "repository": "UbiClaw/pickly",
+  "app_name": "Pickly",
+  "public_key_file": "Resources/UpdatePublicKey.txt",
+  "key_service": "io.github.hoonably.pickly.sparkle-update-key",
+  "key_directory": "Pickly Development",
+  "key_env": "SPARKLE_PRIVATE_KEY_FILE",
+  "update_archive": "Pickly-v{version}.dmg",
+  "installer": "Pickly-v{version}.dmg",
+  "bundle_identifier": "local.hoon.gallery",
+  "source_repository": "UbiClaw/pickly",
+  "public_site_url": "https://ubiclaw.pages.dev/app/pickly",
+  "feed_url": "https://ubiclaw.pages.dev/app/pickly/updates/appcast.xml",
+  "download_url_prefix": "https://github.com/UbiClaw/pickly/releases/download/v{version}/",
+  "release_notes_url": "https://github.com/UbiClaw/pickly/releases/tag/v{version}",
+  "installer_url": "https://ubiclaw.pages.dev/app/pickly/downloads/Pickly.dmg"
+}
